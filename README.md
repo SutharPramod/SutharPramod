@@ -77,17 +77,6 @@ I work with the **MERN stack**, along with PHP and MySQL, and continuously impro
 
 ---
 
-## 🚀 Featured Projects
-
-### 🌐 Portfolio Website
-My personal developer portfolio showcasing my skills, projects, and development journey.
-
-- Built with React.js, Vite, and Tailwind CSS.
-- Interactive animations using Framer Motion and GSAP.
-- Responsive design with modern UI components.
-
-🔗 [Live Demo](https://sutharpramod.github.io/My-Portfolio/) | [Source Code](https://github.com/SutharPramod/My-Portfolio)
-
 ## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)**  
