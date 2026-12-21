@@ -56,13 +56,11 @@ I work with the **MERN stack**, along with PHP and MySQL, and continuously impro
 
 ### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java" />
+  <img src="https://skillicons.dev/icons?i=cpp,python" />
 </p>
 
-- C
 - C++
 - Python
-- Java
 
 ### 🔧 Tools & Libraries
 <p>
